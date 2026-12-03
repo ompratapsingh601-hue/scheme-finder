@@ -1,0 +1,6 @@
+# Lightweight set for hosting the web app (Streamlit Community Cloud, etc.).
+# Without sentence-transformers the app uses the offline hashing embedder.
+# For the full setup (multilingual embeddings, Telegram bot, voice, tests):
+#   pip install -r requirements-full.txt
+numpy>=1.26
+streamlit>=1.38
